@@ -1,2 +1,12 @@
-index.html, notes. md, main. py
-Added neww file
+ index.html
+login.html
+teacher.html
+style.css
+main.js
+citation.js
+offline.js
+firebase-functions/
+app.js
+login.js
+ teacher.js
+assets/ logo.png
